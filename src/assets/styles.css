@@ -1,0 +1,27 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  background: rgb(74, 165, 195);
+  color: rgb(133, 93, 192);
+  padding: 1rem;
+}
+
+.nav a {
+  color: rgb(77, 186, 115);
+  margin: 0 10px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  background: #eee;
+  padding: 10px;
+  margin: 10px 0;
+}
